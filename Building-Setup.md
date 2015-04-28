@@ -1,0 +1,3 @@
+Currently it is not initially possible to build the setup by running buildCC.bat, due to an executable called UpdateManifestVersion.exe that is missing. 
+
+Fortunately the purpose of the executable is fairly obvious and simple to implement. You can find my implementation [here](http://www.mediafire.com/download/yd2xu3yc3cijqbm/UpdateManifestVersion.exe). Just save the file to Microsoft.Research\common\bin and you should be able to build the setup.
